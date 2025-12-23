@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Copy #element_1 + #element_2",
+  "version": "1.0.0",
+  "description": "Copies #element_1 + #element_2 as HTML (WYSIWYG-ish) or Markdown.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Copy elements"
+  },
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "background": { "service_worker": "background.js" },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
